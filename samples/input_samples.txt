@@ -1,0 +1,11 @@
+=== SHORT TEST ===
+Text: ababa
+Pattern: aba
+
+=== MEDIUM TEST ===
+Text: the quick brown fox jumps over the lazy dog
+Pattern: the
+
+=== LONG TEST ===
+Text: (large repetitive text)
+Pattern: aaaaaab

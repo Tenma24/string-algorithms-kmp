@@ -1,0 +1,8 @@
+Short Test Output:
+[0, 2]
+
+Medium Test Output:
+[0, 31]
+
+Long Test Output:
+[0, 7, 14, 22, 30, 37, 44]
